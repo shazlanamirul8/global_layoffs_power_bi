@@ -5,7 +5,11 @@ Power BI dashboard visualizing global layoffs from March 2020 to March 2023. Fol
 
 The Power BI file is in this repo. Open it with Power BI Desktop (free) to explore the dashboard yourself.
 
-[Download Global Layoffs Dashboard.pbix](https://github.com/shazlanamirul8/global_layoffs_power_bi/raw/main/Global%20Layoffs%20Dashboard.pbix)
+[Download Global Layoffs Dashboard.pbix](global_layoff_dashboard.pbix)
+
+The raw dataset is also here, if you want to check the data or try cleaning it yourself.
+
+[Download Global Layoffs Raw_Data.csv](global_layoff.csv)
 
 ## About This Project
 
@@ -30,11 +34,11 @@ The full steps with screenshots are here: [Data Cleaning and Preparation](Data%2
 
    ![most country](images/most_country.png)
 
-4. Amazon had the most layoffs at 18.2K, followed by Google at 12K and Meta at 11K.
+4. Amazon had the most layoffs at 18.2K, followed by Google at 12K and Meta at 11K. Phillips, Microsoft and Salesforce have around 10K employees affected.
 
    ![most company](images/most_company.png)
 
-5. Consumer and Retail were the top industries at 45K and 44K.
+5. Consumer and Retail were the top industries at 45K and 44K. This makes sense due to top companies such as Amazon, Meta and Google which contributed the most are from these two industries.
 
    ![most industry](images/most_industry.png)
 
