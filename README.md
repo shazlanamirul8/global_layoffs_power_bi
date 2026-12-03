@@ -1,4 +1,4 @@
-# Global Layoffs on Power_bi
+# Global Layoffs on Power_BI
 Power BI dashboard visualizing global layoffs from March 2020 to March 2023. Follow-up to my SQL layoffs analysis.
 
 ![Global Layoffs Dashboard](images/dashboard_overview.png)
